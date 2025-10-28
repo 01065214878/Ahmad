@@ -1,0 +1,17 @@
+weightmate-expo/
+│
+├── package.json
+├── firebase.config.example.js
+├── README.md
+│
+└── src/
+    ├── App.js
+        ├── navigation/
+            │   └── StackNavigator.js
+                ├── screens/
+                    │   ├── AuthScreen.js
+                        │   ├── HomeScreen.js
+                            │   └── ProfileScreen.js
+                                └── services/
+                                        └── firebase.js
+                                        
